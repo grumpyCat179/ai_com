@@ -1,0 +1,36 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.dist/
+.build/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# === OS / Editors ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# === Project artifacts ===
+checkpoints/
+logs/
+training_log.csv
+
+# Keep empty dirs in repo if you want the folders tracked
+!checkpoints/.gitkeep
+!logs/.gitkeep
